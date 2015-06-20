@@ -13,7 +13,7 @@ Sword:
 
 Frontflip:
 
-<a href="http://imgur.com/crrtRQQ"><img src="http://i.imgur.com/crrtRQQ.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/ro2Iooq"><img src="http://i.imgur.com/ro2Iooq.png" title="source: imgur.com" /></a>
 
 Dash:
 
