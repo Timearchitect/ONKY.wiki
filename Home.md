@@ -1,5 +1,5 @@
 Welcome to the ONKY wiki!
-
+![ninja](https://github.com/Timearchitect/ONKY/blob/master/ONKY/WikiAssets/Ninja%20Onky.png)
 
 Onky running sprite:
 
