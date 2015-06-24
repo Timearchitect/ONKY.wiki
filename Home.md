@@ -1,6 +1,6 @@
 Welcome to the ONKY wiki!
 ![ninja](https://github.com/Timearchitect/ONKY/blob/master/ONKY/WikiAssets/Ninja%20Onky.png)
-
+![](https://github.com/Timearchitect/ONKY/blob/master/ONKY/WikiAssets/laser%20Onky.jpg)
 Onky running sprite:
 
 <a href="http://imgur.com/CrdbwIy"><img src="http://i.imgur.com/CrdbwIy.png" title="source: imgur.com" /></a>
