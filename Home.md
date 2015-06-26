@@ -11,6 +11,34 @@ correct size:
 Sword:
 <a href="http://imgur.com/2EE0Qj6"><img src="http://i.imgur.com/2EE0Qj6.png" title="source: imgur.com" /></a>
 
+
+Punch1:
+
+<a href="http://imgur.com/PAjh7ix"><img src="http://i.imgur.com/PAjh7ix.png" title="source: imgur.com" /></a>
+
+punch2:
+
+<a href="http://imgur.com/DI1QmG4"><img src="http://i.imgur.com/DI1QmG4.png" title="source: imgur.com" /></a>
+
+punch3:
+
+<a href="http://imgur.com/8x8BebB"><img src="http://i.imgur.com/8x8BebB.png" title="source: imgur.com" /></a>
+
+punch4:
+
+<a href="http://imgur.com/1HAhRV7"><img src="http://i.imgur.com/1HAhRV7.png" title="source: imgur.com" /></a>
+
+punch5:
+
+<a href="http://imgur.com/dw9ctIt"><img src="http://i.imgur.com/dw9ctIt.png" title="source: imgur.com" /></a>
+
+punch6:
+
+<a href="http://imgur.com/62fzmXM"><img src="http://i.imgur.com/62fzmXM.png" title="source: imgur.com" /></a>
+
+punch7:
+
+<a href="http://imgur.com/D7hzA5p"><img src="http://i.imgur.com/D7hzA5p.png" title="source: imgur.com" /></a>
 Frontflip:
 
 <a href="http://imgur.com/ro2Iooq"><img src="http://i.imgur.com/ro2Iooq.png" title="source: imgur.com" /></a>
